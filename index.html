@@ -1,108 +1,174 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Stefan Boleznov – Junior Backend Developer</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; background: #f9f9f9; }
-    header { background: #4a90e2; color: white; padding: 2rem 1rem; text-align: center; }
-    header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
-    header p { font-size: 1.1rem; }
-    nav { margin-top: 1rem; }
-    nav a { margin: 0 0.5rem; color: white; text-decoration: none; font-weight: bold; }
-    section { padding: 2rem 1rem; max-width: 800px; margin: auto; }
-    h2 { margin-bottom: 1rem; color: #4a90e2; }
-    .skills, .projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
-    .project, .skill { background: white; padding: 1rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
-    footer { text-align: center; padding: 1rem; background: #eee; font-size: 0.9rem; }
-    @media(max-width: 600px) {
-      header h1 { font-size: 2rem; }
-      .skills, .projects { grid-template-columns: 1fr; }
-    }
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stepan Boleznov – Junior Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
+
 <body>
   <header>
-    <h1>Stepan Boleznov</h1>
-    <p>Junior Backend Developer | Python, FastAPI, PostgreSQL</p>
+    <div class="header-top">
+      <div class="theme-toggle">
+        <button id="theme-toggle" aria-label="Переключить тему">
+          <span id="theme-icon">🌙</span>
+        </button>
+      </div>
+      <div class="header-icons">
+        <a href="https://t.me/sboleznov" title="Telegram" target="_blank" rel="noopener">
+          <i class="fab fa-telegram"></i>
+        </a>
+        <a href="https://github.com/Dbyavol" title="GitHub" target="_blank" rel="noopener">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+    </div>
+
+    <h1>Степан Болезнов</h1>
+    <p> Junior Backend Developer | Python, FastAPI, PostgreSQL </p>
+
+
     <nav>
       <a href="#about">О себе</a>
+      <a href="#education">Образование</a>
       <a href="#skills">Навыки</a>
       <a href="#projects">Проекты</a>
-      <a href="#education">Образование</a>
-      <a href="#certs">Сертификаты</a>
-      <a href="#contact">Контакты</a>
+      <a href="#certs">Дополнительное образование</a>
+      <a href="#hackathons">Кейс-чемпионаты</a>
+      <a href="#contacts">Контакты</a>
     </nav>
   </header>
 
   <section id="about">
     <h2>О себе</h2>
-    <p>Я 3-й курс бакалавриата ВШЭ по направлению Информационные науки и прикладные технологии. Люблю решать реальные задачи кодом: от автоматизации рутины до построения надёжных API и ETL-конвейеров. Сейчас развиваюсь в backend-разработке и Data Engineering.</p>
+    <p>Я — студент 4 курса НИУ ВШЭ по направлению "Информатика и вычислительная техника", специализируюсь на backend-разработке с использованием Python. Интересуюсь построением надёжных, масштабируемых систем и автоматизацией бизнес-процессов.</p>
+
+    <p>Имею опыт создания API-сервисов, интеграции с внешними источниками данных (в том числе веб-скрейпинг), работы с БД и контейнеризацией через Docker. </p>
+
+    <p>В работе ценю чистый код, прозрачность процессов и постоянное улучшение. Вижу себя в команде, где можно расти вместе с продуктом и приносить ощутимую пользу.</p>
+  </section>
+
+
+  <section id="education">
+    <h2>Образование</h2>
+    <p><strong>Высшая школа экономики (HSE), Москва</strong><br>Бакалавр, Информатика и вычислительная техника
+      (2022–2026)<br>Очная форма, бюджет</p>
   </section>
 
   <section id="skills">
-    <h2>Технические навыки</h2>
+    <h2>Навыки</h2>
     <div class="skills">
-      <div class="skill"><strong>Языки:</strong> Python, SQL</div>
+      <div class="skill"><strong>Языки программирования:</strong> Python, SQL</div>
       <div class="skill"><strong>Фреймворки:</strong> FastAPI, Scrapy, Playwright, PyQt</div>
-      <div class="skill"><strong>БД & DevOps:</strong> PostgreSQL, Docker, Kafka, Git, Jenkins, Kubernetes, Ansible, ELK</div>
-      <div class="skill"><strong>Data Tools:</strong> Airflow, dbt, Liquibase</div>
-      <div class="skill"><strong>Методы:</strong> REST API, ETL, веб-скрейпинг, автоматизация</div>
+      <div class="skill"><strong>БД & DevOps:</strong> PostgreSQL, Docker, Git</div>
+      <div class="skill"><strong>Оркестрация и автоматизация:</strong> Airflow, dbt, Liquibase</div>
+      <div class="skill"><strong>Принципы и подходы:</strong> ООП, REST API, ассинхронность, тестирование</div>
       <div class="skill"><strong>Языки:</strong> Русский (родной), Английский (Upper-intermediate)</div>
     </div>
   </section>
+
 
   <section id="projects">
     <h2>Ключевые проекты</h2>
     <div class="projects">
       <div class="project">
-        <h3>Equipment Tracker App</h3>
+        <h3><a href="https://github.com/Dbyavol/Equipment-issuance-accounting-program" target="_blank"
+            rel="noopener">Equipment Tracker App</a></h3>
         <p>Десктоп-приложение для учёта выдачи оборудования: GUI на PyQt + backend API на FastAPI.</p>
         <p><em>Стек:</em> Python, PyQt, FastAPI, PostgreSQL</p>
       </div>
       <div class="project">
-        <h3>Flexible Crawler</h3>
+        <h3><a href="https://github.com/Dbyavol/flexible-crawler" target="_blank" rel="noopener">Flexible Crawler</a>
+        </h3>
         <p>Браузерное расширение и API для запуска настраиваемых краулеров.</p>
         <p><em>Стек:</em> Python, Scrapy, FastAPI, Kafka, Docker</p>
       </div>
       <div class="project">
-        <h3>Market Analytics</h3>
+        <h3><a href="https://github.com/Dbyavol/market-analytics" target="_blank" rel="noopener">Market Analytics</a>
+        </h3>
         <p>Сервис сравнения цен с разных сайтов: сбор, очистка и отчёты.</p>
         <p><em>Стек:</em> Python, Playwright, pandas</p>
       </div>
       <div class="project">
-        <h3>Competition Analyzer</h3>
+        <h3><a href="https://github.com/Dbyavol/competition-analyzer" target="_blank" rel="noopener">Competition
+            Analyzer</a></h3>
         <p>Интерактивные визуализации результатов спортивного ориентирования.</p>
         <p><em>Стек:</em> Python, Playwright, pandas, Plotly</p>
       </div>
     </div>
   </section>
 
-  <section id="education">
-    <h2>Образование</h2>
-    <p><strong>Высшая школа экономики (HSE), Москва</strong><br>Бакалавр, Информационные науки и прикладные технологии (2022–настоящее время)</p>
-  </section>
+
 
   <section id="certs">
-    <h2>Сертификаты и курсы</h2>
+    <h2>Дополнительное образование</h2>
     <ul>
-      <li>Python Developer (Stepik, 2024)</li>
-      <li>Введение в Data Engineering (Stepik, 2024)</li>
-      <li>…</li>
+      <li>
+        <a href="images/ml.pdf" target="_blank">
+          Машинное Обучение в Python (Stepik, 2025)
+        </a><br>
+      </li>
+      <li>
+        <a href="images/asyncio.pdf" target="_blank">
+          Асинхронный Python (Stepik, 2025)
+        </a><br>
+      </li>
+      <li>
+        <a href="images/data science.pdf" target="_blank">
+          Big Data и Data Science (Stepik, 2024)
+        </a><br>
+      </li>
     </ul>
   </section>
 
-  <section id="contact">
-    <h2>Контакты</h2>
-    <p>Email: stepa.b@example.com</p>
-    <p>GitHub: <a href="https://github.com/your-nick" target="_blank">github.com/your-nick</a></p>
-    <p>LinkedIn: <a href="https://linkedin.com/in/your-profile" target="_blank">linkedin.com/in/your-profile</a></p>
+  <section id="hackathons">
+    <h2>Участие в хакатонах и кейс-чемпионатах</h2>
+    <ul>
+      <li>
+        <a href="images/Авито  MI Cup 2025.pdf" target="_blank">
+          AvitoTech ML Cup 2025
+        </a><br>
+      </li>
   </section>
+
+  <section id="contacts">
+    <h2>Контакты</h2>
+    <p><i class="fas fa-envelope"></i> Stepa0725@yandex.ru</p>
+    <p><i class="fas fa-phone"></i> +7 (905) 542-2706</p>
+  </section>
+
+
 
   <footer>
     &copy; 2025 Stepan Boleznov — Все права защищены.
   </footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      const toggleButton = document.getElementById("theme-toggle");
+      const icon = document.getElementById("theme-icon");
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const currentTheme = localStorage.getItem("theme");
+
+      function setTheme(isDark) {
+        document.body.classList.toggle("dark", isDark);
+        icon.textContent = isDark ? "🌙" : "☀️";
+        localStorage.setItem("theme", isDark ? "dark" : "light");
+      }
+
+      // По умолчанию всегда тёмная тема, если пользователь не выбрал явно светлую
+      setTheme(currentTheme === "dark" || (!currentTheme && prefersDark));
+
+      toggleButton.addEventListener("click", () => {
+        const isDark = !document.body.classList.contains("dark");
+        setTheme(isDark);
+      });
+    });
+  </script>
+
 </body>
+
 </html>
