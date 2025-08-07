@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stefan Boleznov – Junior Backend Developer</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; background: #f9f9f9; }
+    header { background: #4a90e2; color: white; padding: 2rem 1rem; text-align: center; }
+    header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+    header p { font-size: 1.1rem; }
+    nav { margin-top: 1rem; }
+    nav a { margin: 0 0.5rem; color: white; text-decoration: none; font-weight: bold; }
+    section { padding: 2rem 1rem; max-width: 800px; margin: auto; }
+    h2 { margin-bottom: 1rem; color: #4a90e2; }
+    .skills, .projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
+    .project, .skill { background: white; padding: 1rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    footer { text-align: center; padding: 1rem; background: #eee; font-size: 0.9rem; }
+    @media(max-width: 600px) {
+      header h1 { font-size: 2rem; }
+      .skills, .projects { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Stepan Boleznov</h1>
+    <p>Junior Backend Developer | Python, FastAPI, PostgreSQL</p>
+    <nav>
+      <a href="#about">О себе</a>
+      <a href="#skills">Навыки</a>
+      <a href="#projects">Проекты</a>
+      <a href="#education">Образование</a>
+      <a href="#certs">Сертификаты</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>О себе</h2>
+    <p>Я 3-й курс бакалавриата ВШЭ по направлению Информационные науки и прикладные технологии. Люблю решать реальные задачи кодом: от автоматизации рутины до построения надёжных API и ETL-конвейеров. Сейчас развиваюсь в backend-разработке и Data Engineering.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Технические навыки</h2>
+    <div class="skills">
+      <div class="skill"><strong>Языки:</strong> Python, SQL</div>
+      <div class="skill"><strong>Фреймворки:</strong> FastAPI, Scrapy, Playwright, PyQt</div>
+      <div class="skill"><strong>БД & DevOps:</strong> PostgreSQL, Docker, Kafka, Git, Jenkins, Kubernetes, Ansible, ELK</div>
+      <div class="skill"><strong>Data Tools:</strong> Airflow, dbt, Liquibase</div>
+      <div class="skill"><strong>Методы:</strong> REST API, ETL, веб-скрейпинг, автоматизация</div>
+      <div class="skill"><strong>Языки:</strong> Русский (родной), Английский (Upper-intermediate)</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Ключевые проекты</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Equipment Tracker App</h3>
+        <p>Десктоп-приложение для учёта выдачи оборудования: GUI на PyQt + backend API на FastAPI.</p>
+        <p><em>Стек:</em> Python, PyQt, FastAPI, PostgreSQL</p>
+      </div>
+      <div class="project">
+        <h3>Flexible Crawler</h3>
+        <p>Браузерное расширение и API для запуска настраиваемых краулеров.</p>
+        <p><em>Стек:</em> Python, Scrapy, FastAPI, Kafka, Docker</p>
+      </div>
+      <div class="project">
+        <h3>Market Analytics</h3>
+        <p>Сервис сравнения цен с разных сайтов: сбор, очистка и отчёты.</p>
+        <p><em>Стек:</em> Python, Playwright, pandas</p>
+      </div>
+      <div class="project">
+        <h3>Competition Analyzer</h3>
+        <p>Интерактивные визуализации результатов спортивного ориентирования.</p>
+        <p><em>Стек:</em> Python, Playwright, pandas, Plotly</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Образование</h2>
+    <p><strong>Высшая школа экономики (HSE), Москва</strong><br>Бакалавр, Информационные науки и прикладные технологии (2022–настоящее время)</p>
+  </section>
+
+  <section id="certs">
+    <h2>Сертификаты и курсы</h2>
+    <ul>
+      <li>Python Developer (Stepik, 2024)</li>
+      <li>Введение в Data Engineering (Stepik, 2024)</li>
+      <li>…</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Контакты</h2>
+    <p>Email: stepa.b@example.com</p>
+    <p>GitHub: <a href="https://github.com/your-nick" target="_blank">github.com/your-nick</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/your-profile" target="_blank">linkedin.com/in/your-profile</a></p>
+  </section>
+
+  <footer>
+    &copy; 2025 Stepan Boleznov — Все права защищены.
+  </footer>
+</body>
+</html>
